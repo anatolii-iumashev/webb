@@ -1,0 +1,24 @@
+<svg width="452" height="220" viewBox="0 0 452 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="452" height="220" fill="#F4F4F6"/>
+<rect x="33" y="16" width="386" height="188" rx="12" fill="white" stroke="#E2E0E0"/>
+<rect x="141" y="42" width="170" height="4" rx="2" fill="#A0A0A0"/>
+<rect x="111" y="52" width="230" height="3" rx="1.5" fill="#C5C5CC"/>
+<!-- carousel track -->
+<rect x="33" y="82" width="386" height="64" rx="0" fill="#F8F8FA"/>
+<!-- left arrow -->
+<rect x="40" y="96" width="24" height="36" rx="6" fill="#E0E0E6"/>
+<polygon points="52,108 46,114 52,120" fill="#909090"/>
+<!-- logos in carousel -->
+<rect x="76" y="92" width="56" height="44" rx="8" fill="#E8E8EC"/><rect x="84" y="100" width="40" height="28" rx="4" fill="#D0D0D6"/>
+<rect x="144" y="92" width="56" height="44" rx="8" fill="#E8E8EC"/><rect x="152" y="100" width="40" height="28" rx="4" fill="#D0D0D6"/>
+<rect x="212" y="92" width="56" height="44" rx="8" fill="#E8E8EC"/><rect x="220" y="100" width="40" height="28" rx="4" fill="#D0D0D6"/>
+<rect x="280" y="92" width="56" height="44" rx="8" fill="#E8E8EC"/><rect x="288" y="100" width="40" height="28" rx="4" fill="#D0D0D6"/>
+<!-- right arrow -->
+<rect x="388" y="96" width="24" height="36" rx="6" fill="#E0E0E6"/>
+<polygon points="400,108 406,114 400,120" fill="#909090"/>
+<!-- dots -->
+<circle cx="206" cy="168" r="3" fill="#303030"/>
+<circle cx="218" cy="168" r="3" fill="#C5C5CC"/>
+<circle cx="230" cy="168" r="3" fill="#C5C5CC"/>
+<circle cx="242" cy="168" r="3" fill="#C5C5CC"/>
+</svg>

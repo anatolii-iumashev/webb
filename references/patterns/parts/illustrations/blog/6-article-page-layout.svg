@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#f8fafc" rx="8"/>
+  <rect x="8" y="8" width="384" height="100" fill="#e0e7ff" rx="8"/>
+  <text x="200" y="60" text-anchor="middle" font-size="14" fill="#4338ca" font-family="sans-serif" font-weight="600">Hero Image</text>
+  <rect x="40" y="116" width="320" height="156" fill="white" rx="6" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="60" y="138" font-size="11" fill="#1e293b" font-family="sans-serif" font-weight="700">Article Title Goes Here</text>
+  <text x="60" y="154" font-size="8" fill="#64748b" font-family="sans-serif">By Author Name · May 15, 2025 · 8 min read</text>
+  <line x1="60" y1="162" x2="340" y2="162" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="60" y="178" font-size="8" fill="#475569" font-family="sans-serif">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod</text>
+  <text x="60" y="192" font-size="8" fill="#475569" font-family="sans-serif">tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim</text>
+  <text x="60" y="206" font-size="8" fill="#475569" font-family="sans-serif">veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</text>
+  <text x="60" y="222" font-size="8" fill="#475569" font-family="sans-serif">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum</text>
+  <text x="60" y="236" font-size="8" fill="#475569" font-family="sans-serif">dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat.</text>
+  <text x="60" y="252" font-size="8" fill="#475569" font-family="sans-serif">Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</text>
+</svg>

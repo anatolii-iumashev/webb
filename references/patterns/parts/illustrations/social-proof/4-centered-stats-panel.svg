@@ -1,0 +1,35 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_sp4)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<!-- nav -->
+<circle cx="165" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="172" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="179" cy="49" r="2.5" fill="#C5C5CC"/>
+<!-- contrast panel bg -->
+<rect x="50" y="66" width="352" height="166" rx="10" fill="#303030"/>
+<!-- H2 white -->
+<rect x="155" y="82" width="141" height="5" rx="2.5" fill="#525252"/>
+<text x="225" y="76" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="white">Trusted by industry leaders</text>
+<!-- stat cards on dark -->
+<rect x="80" y="100" width="72" height="50" rx="6" fill="#404040"/>
+<text x="116" y="122" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="white">10M+</text>
+<text x="116" y="140" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#A0A0A6">Downloads</text>
+<rect x="164" y="100" width="72" height="50" rx="6" fill="#404040"/>
+<text x="200" y="122" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="white">99.9%</text>
+<text x="200" y="140" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#A0A0A6">Uptime</text>
+<rect x="248" y="100" width="72" height="50" rx="6" fill="#404040"/>
+<text x="284" y="122" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="white">500+</text>
+<text x="284" y="140" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#A0A0A6">Integrations</text>
+<rect x="332" y="100" width="72" height="50" rx="6" fill="#404040"/>
+<text x="368" y="122" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="white">4.9★</text>
+<text x="368" y="140" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#A0A0A6">Rating</text>
+<!-- CTA -->
+<rect x="175" y="168" width="101" height="24" rx="5" fill="white"/>
+<text x="225" y="184" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#303030">Learn more →</text>
+</g>
+<defs><clipPath id="clip0_sp4"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

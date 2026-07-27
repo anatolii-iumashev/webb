@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <rect width="800" height="400" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <!-- Left text -->
+  <rect x="40" y="45" width="100" height="12" rx="6" fill="#3b82f6"/>
+  <rect x="40" y="68" width="300" height="24" rx="4" fill="#334155"/>
+  <rect x="40" y="102" width="260" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="40" y="120" width="220" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="40" y="145" width="130" height="36" rx="18" fill="#3b82f6"/>
+  <rect x="56" y="157" width="98" height="12" rx="6" fill="#fff"/>
+  <!-- Stats row -->
+  <rect x="40" y="215" width="720" height="1" rx="0.5" fill="#e2e8f0"/>
+  <rect x="60" y="245" width="120" height="28" rx="4" fill="#1e293b"/>
+  <rect x="60" y="280" width="100" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="220" y="245" width="120" height="28" rx="4" fill="#1e293b"/>
+  <rect x="220" y="280" width="100" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="380" y="245" width="120" height="28" rx="4" fill="#1e293b"/>
+  <rect x="380" y="280" width="100" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="540" y="245" width="120" height="28" rx="4" fill="#1e293b"/>
+  <rect x="540" y="280" width="100" height="10" rx="5" fill="#94a3b8"/>
+  <!-- Right image -->
+  <rect x="420" y="40" width="340" height="140" rx="8" fill="#dbeafe"/>
+  <text x="590" y="118" text-anchor="middle" fill="#93c5fd" font-size="12">Product / Team Image</text>
+</svg>

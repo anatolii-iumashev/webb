@@ -1,0 +1,37 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_f1)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<!-- page content mock -->
+<rect x="55" y="42" width="341" height="40" rx="6" fill="#F3F4F6"/>
+<rect x="55" y="92" width="341" height="16" rx="4" fill="#F3F4F6"/>
+<rect x="55" y="118" width="341" height="16" rx="4" fill="#F3F4F6"/>
+<!-- footer area -->
+<rect x="55" y="150" width="341" height="90" rx="6" fill="#1A1A2E"/>
+<!-- columns -->
+<rect x="70" y="162" width="22" height="22" rx="5" fill="white"/>
+<text x="70" y="195" font-family="sans-serif" font-size="7" fill="#8E8EA0">AI platform for</text>
+<text x="70" y="207" font-family="sans-serif" font-size="7" fill="#8E8EA0">modern teams</text>
+<text x="165" y="170" font-family="sans-serif" font-size="7" font-weight="600" fill="white">Product</text>
+<text x="165" y="184" font-family="sans-serif" font-size="6" fill="#8E8EA0">Features</text>
+<text x="165" y="196" font-family="sans-serif" font-size="6" fill="#8E8EA0">Pricing</text>
+<text x="165" y="208" font-family="sans-serif" font-size="6" fill="#8E8EA0">Changelog</text>
+<text x="240" y="170" font-family="sans-serif" font-size="7" font-weight="600" fill="white">Company</text>
+<text x="240" y="184" font-family="sans-serif" font-size="6" fill="#8E8EA0">About</text>
+<text x="240" y="196" font-family="sans-serif" font-size="6" fill="#8E8EA0">Careers</text>
+<text x="240" y="208" font-family="sans-serif" font-size="6" fill="#8E8EA0">Contact</text>
+<text x="315" y="170" font-family="sans-serif" font-size="7" font-weight="600" fill="white">Legal</text>
+<text x="315" y="184" font-family="sans-serif" font-size="6" fill="#8E8EA0">Privacy</text>
+<text x="315" y="196" font-family="sans-serif" font-size="6" fill="#8E8EA0">Terms</text>
+<text x="315" y="208" font-family="sans-serif" font-size="6" fill="#8E8EA0">Cookies</text>
+<!-- copyright bar -->
+<line x1="70" y1="218" x2="381" y2="218" stroke="#2D2D4A" stroke-width=".8"/>
+<text x="225" y="232" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#8E8EA0">© 2025 Company. All rights reserved.</text>
+</g>
+<defs><clipPath id="clip_f1"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

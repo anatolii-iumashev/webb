@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <!-- Center hub -->
+  <rect x="140" y="84" width="120" height="72" rx="12" fill="#3b82f6"/>
+  <text x="200" y="122" font-size="9" fill="#fff" font-weight="bold" text-anchor="middle">Your</text>
+  <text x="200" y="134" font-size="9" fill="#fff" font-weight="bold" text-anchor="middle">Platform</text>
+
+  <!-- Top -->
+  <rect x="130" y="14" width="140" height="52" rx="8" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="200" cy="30" r="6" fill="#3b82f6"/>
+  <rect x="148" y="42" width="104" height="4" rx="2" fill="#334155"/>
+  <rect x="160" y="50" width="80" height="3" rx="1.5" fill="#94a3b8"/>
+  <!-- connector line top -->
+  <line x1="200" y1="66" x2="200" y2="84" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="3 2"/>
+
+  <!-- Left -->
+  <rect x="10" y="94" width="114" height="52" rx="8" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="38" cy="110" r="6" fill="#10b981"/>
+  <rect x="38" y="124" width="70" height="4" rx="2" fill="#334155"/>
+  <rect x="38" y="132" width="60" height="3" rx="1.5" fill="#94a3b8"/>
+  <line x1="124" y1="120" x2="140" y2="120" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="3 2"/>
+
+  <!-- Right -->
+  <rect x="276" y="94" width="114" height="52" rx="8" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="304" cy="110" r="6" fill="#f59e0b"/>
+  <rect x="304" y="124" width="70" height="4" rx="2" fill="#334155"/>
+  <rect x="304" y="132" width="60" height="3" rx="1.5" fill="#94a3b8"/>
+  <line x1="260" y1="120" x2="276" y2="120" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="3 2"/>
+
+  <!-- Bottom -->
+  <rect x="130" y="174" width="140" height="52" rx="8" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="200" cy="190" r="6" fill="#8b5cf6"/>
+  <rect x="148" y="202" width="104" height="4" rx="2" fill="#334155"/>
+  <rect x="160" y="210" width="80" height="3" rx="1.5" fill="#94a3b8"/>
+  <line x1="200" y1="156" x2="200" y2="174" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="3 2"/>
+</svg>

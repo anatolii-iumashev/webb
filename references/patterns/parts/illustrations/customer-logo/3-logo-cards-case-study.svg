@@ -1,0 +1,35 @@
+<svg width="452" height="260" viewBox="0 0 452 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="452" height="260" fill="#F4F4F6"/>
+<rect x="28" y="16" width="396" height="230" rx="12" fill="white" stroke="#E2E0E0"/>
+<rect x="156" y="36" width="140" height="4" rx="2" fill="#A0A0A0"/>
+<!-- card 1 -->
+<rect x="48" y="60" width="112" height="80" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="68" y="72" width="72" height="32" rx="6" fill="#E0E0E6"/>
+<text x="104" y="122" text-anchor="middle" font-size="8" fill="#606060" font-family="sans-serif">Acme Corp</text>
+<rect x="74" y="130" width="60" height="14" rx="4" fill="#303030"/>
+<!-- card 2 -->
+<rect x="172" y="60" width="112" height="80" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="192" y="72" width="72" height="32" rx="6" fill="#E0E0E6"/>
+<text x="228" y="122" text-anchor="middle" font-size="8" fill="#606060" font-family="sans-serif">Globex Inc</text>
+<rect x="198" y="130" width="60" height="14" rx="4" fill="#303030"/>
+<!-- card 3 -->
+<rect x="296" y="60" width="112" height="80" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="316" y="72" width="72" height="32" rx="6" fill="#E0E0E6"/>
+<text x="352" y="122" text-anchor="middle" font-size="8" fill="#606060" font-family="sans-serif">Initech</text>
+<rect x="322" y="130" width="60" height="14" rx="4" fill="#303030"/>
+<!-- card 4 -->
+<rect x="48" y="156" width="112" height="80" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="68" y="168" width="72" height="32" rx="6" fill="#E0E0E6"/>
+<text x="104" y="218" text-anchor="middle" font-size="8" fill="#606060" font-family="sans-serif">Umbrella</text>
+<rect x="74" y="226" width="60" height="14" rx="4" fill="#303030"/>
+<!-- card 5 -->
+<rect x="172" y="156" width="112" height="80" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="192" y="168" width="72" height="32" rx="6" fill="#E0E0E6"/>
+<text x="228" y="218" text-anchor="middle" font-size="8" fill="#606060" font-family="sans-serif">Stark Ind</text>
+<rect x="198" y="226" width="60" height="14" rx="4" fill="#303030"/>
+<!-- card 6 -->
+<rect x="296" y="156" width="112" height="80" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="316" y="168" width="72" height="32" rx="6" fill="#E0E0E6"/>
+<text x="352" y="218" text-anchor="middle" font-size="8" fill="#606060" font-family="sans-serif">Wayne Ent</text>
+<rect x="322" y="226" width="60" height="14" rx="4" fill="#303030"/>
+</svg>

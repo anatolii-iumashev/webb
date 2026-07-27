@@ -1,0 +1,32 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_n6)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<!-- hero area with bg -->
+<rect x="33.5" y="29.5" width="384" height="120" rx="11.5" fill="#E8ECF0"/>
+<rect x="33.5" y="133.5" width="384" height="16" fill="white"/>
+<!-- transparent navbar area -->
+<rect x="33.5" y="29.5" width="384" height="36" fill="transparent"/>
+<rect x="33.5" y="53.5" width="384" height="12" fill="transparent"/>
+<!-- text in white for transparent nav -->
+<text x="85" y="50" font-family="sans-serif" font-size="10" font-weight="600" fill="white">Brand</text>
+<text x="200" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="white">Features</text>
+<text x="260" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="white">Pricing</text>
+<text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="white">About</text>
+<rect x="360" y="39" width="50" height="18" rx="5" fill="white"/>
+<text x="385" y="51" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#303030">Login</text>
+<!-- hero content -->
+<text x="225" y="90" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="white">Hero Headline</text>
+<text x="225" y="106" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#D0D5DD">Subheadline text goes here</text>
+<!-- scroll arrow -->
+<text x="225" y="145" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#8E8E93">navbar becomes solid on scroll →</text>
+<!-- content below -->
+<rect x="55" y="165" width="341" height="70" rx="6" fill="#F3F4F6"/>
+</g>
+<defs><clipPath id="clip_n6"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

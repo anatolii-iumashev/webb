@@ -1,0 +1,26 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_f4)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<!-- page content -->
+<rect x="55" y="42" width="341" height="90" rx="6" fill="#F3F4F6"/>
+<!-- centered footer -->
+<line x1="55" y1="148" x2="396" y2="148" stroke="#E2E2E6" stroke-width=".8"/>
+<rect x="203" y="160" width="44" height="22" rx="5" fill="#303030"/>
+<text x="225" y="174" text-anchor="middle" font-family="sans-serif" font-size="8" fill="white">Logo</text>
+<!-- social icons -->
+<circle cx="195" cy="200" r="7" stroke="#8E8E93" stroke-width=".8" fill="none"/>
+<text x="195" y="203" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#8E8E93">tw</text>
+<circle cx="225" cy="200" r="7" stroke="#8E8E93" stroke-width=".8" fill="none"/>
+<text x="225" y="203" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#8E8E93">fb</text>
+<circle cx="255" cy="200" r="7" stroke="#8E8E93" stroke-width=".8" fill="none"/>
+<text x="255" y="203" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#8E8E93">ig</text>
+<text x="225" y="226" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#8E8E93">© 2025 Brand. All rights reserved.</text>
+</g>
+<defs><clipPath id="clip_f4"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

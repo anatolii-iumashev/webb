@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <!-- Left: Illustration placeholder -->
+  <rect x="14" y="14" width="180" height="192" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <rect x="40" y="40" width="128" height="90" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="104" cy="70" r="18" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <rect x="74" y="100" width="60" height="6" rx="3" fill="#3b82f6"/>
+  <!-- Chart bars -->
+  <rect x="60" y="140" width="12" height="30" rx="2" fill="#3b82f6" opacity="0.6"/>
+  <rect x="78" y="120" width="12" height="50" rx="2" fill="#3b82f6"/>
+  <rect x="96" y="130" width="12" height="40" rx="2" fill="#3b82f6" opacity="0.8"/>
+  <rect x="114" y="150" width="12" height="20" rx="2" fill="#3b82f6" opacity="0.5"/>
+  <rect x="132" y="110" width="12" height="60" rx="2" fill="#3b82f6" opacity="0.7"/>
+  <!-- Right: Features -->
+  <rect x="210" y="14" width="12" height="4" rx="2" fill="#3b82f6"/>
+  <rect x="210" y="24" width="140" height="9" rx="4.5" fill="#334155"/>
+  <rect x="210" y="38" width="160" height="5" rx="2.5" fill="#94a3b8"/>
+  <!-- Feature items -->
+  <rect x="210" y="54" width="174" height="36" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="228" cy="72" r="6" fill="#3b82f6"/>
+  <rect x="242" y="67" width="110" height="4" rx="2" fill="#334155"/>
+  <rect x="242" y="75" width="130" height="3" rx="1.5" fill="#94a3b8"/>
+
+  <rect x="210" y="98" width="174" height="36" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="228" cy="116" r="6" fill="#10b981"/>
+  <rect x="242" y="111" width="110" height="4" rx="2" fill="#334155"/>
+  <rect x="242" y="119" width="130" height="3" rx="1.5" fill="#94a3b8"/>
+
+  <rect x="210" y="142" width="174" height="36" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="228" cy="160" r="6" fill="#f59e0b"/>
+  <rect x="242" y="155" width="110" height="4" rx="2" fill="#334155"/>
+  <rect x="242" y="163" width="130" height="3" rx="1.5" fill="#94a3b8"/>
+</svg>

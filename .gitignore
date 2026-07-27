@@ -1,2 +1,5 @@
 references/
 webb.code-workspace
+!references/
+references/*
+!references/patterns

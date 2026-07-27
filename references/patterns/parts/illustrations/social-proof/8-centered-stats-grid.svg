@@ -1,0 +1,35 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_sp8)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<circle cx="165" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="172" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="179" cy="49" r="2.5" fill="#C5C5CC"/>
+<!-- centered H2 -->
+<rect x="130" y="72" width="191" height="5" rx="2.5" fill="#E2E2E6"/>
+<rect x="155" y="84" width="141" height="5" rx="2.5" fill="#E2E2E6"/>
+<!-- 3x2 grid -->
+<rect x="55" y="100" width="82" height="48" rx="5" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="96" y="120" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#303030">10M+</text>
+<text x="96" y="138" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Downloads</text>
+<rect x="147" y="100" width="82" height="48" rx="5" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="188" y="120" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#303030">99.9%</text>
+<text x="188" y="138" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Uptime</text>
+<rect x="239" y="100" width="82" height="48" rx="5" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="280" y="120" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#303030">500+</text>
+<text x="280" y="138" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Integrations</text>
+<rect x="55" y="156" width="82" height="48" rx="5" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="96" y="176" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#303030">4.9★</text>
+<text x="96" y="194" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Rating</text>
+<rect x="147" y="156" width="82" height="48" rx="5" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="188" y="176" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#303030">$10M+</text>
+<text x="188" y="194" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Saved</text>
+<rect x="239" y="156" width="82" height="48" rx="5" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="280" y="176" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#303030">24/7</text>
+<text x="280" y="194" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Support</text>
+</g>
+<defs><clipPath id="clip0_sp8"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

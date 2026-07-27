@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#f8fafc" rx="8"/>
+  <rect x="10" y="10" width="245" height="130" fill="#e0e7ff" rx="8" stroke="#c7d2fe" stroke-width="1.5"/>
+  <text x="20" y="30" font-size="8" fill="#6366f1" font-family="sans-serif">FEATURED</text>
+  <text x="132" y="70" text-anchor="middle" font-size="13" fill="#4338ca" font-family="sans-serif" font-weight="600">The Future of AI</text>
+  <text x="132" y="90" text-anchor="middle" font-size="10" fill="#6366f1" font-family="sans-serif">By John Doe · May 15, 2025</text>
+  <rect x="265" y="10" width="125" height="130" fill="#fce7f3" rx="8" stroke="#f9a8d4" stroke-width="1.5"/>
+  <text x="327" y="50" text-anchor="middle" font-size="10" fill="#be185d" font-family="sans-serif" font-weight="600">Article 2</text>
+  <text x="327" y="70" text-anchor="middle" font-size="8" fill="#be185d" font-family="sans-serif">May 14</text>
+  <line x1="280" y1="95" x2="370" y2="95" stroke="#f9a8d4" stroke-width="0.5"/>
+  <text x="327" y="110" text-anchor="middle" font-size="10" fill="#be185d" font-family="sans-serif" font-weight="600">Article 3</text>
+  <rect x="10" y="150" width="98" height="100" fill="#dcfce7" rx="8" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="59" y="195" text-anchor="middle" font-size="10" fill="#166534" font-family="sans-serif" font-weight="600">Article 4</text>
+  <text x="59" y="212" text-anchor="middle" font-size="8" fill="#166534" font-family="sans-serif">May 13</text>
+  <rect x="116" y="150" width="98" height="100" fill="#fef9c3" rx="8" stroke="#fde68a" stroke-width="1.5"/>
+  <text x="165" y="195" text-anchor="middle" font-size="10" fill="#854d0e" font-family="sans-serif" font-weight="600">Article 5</text>
+  <text x="165" y="212" text-anchor="middle" font-size="8" fill="#854d0e" font-family="sans-serif">May 12</text>
+  <rect x="222" y="150" width="168" height="100" fill="#ede9fe" rx="8" stroke="#ddd6fe" stroke-width="1.5"/>
+  <text x="306" y="195" text-anchor="middle" font-size="12" fill="#6b21a8" font-family="sans-serif" font-weight="600">CTA: Subscribe</text>
+  <text x="306" y="215" text-anchor="middle" font-size="10" fill="#7c3aed" font-family="sans-serif">Get weekly updates</text>
+</svg>

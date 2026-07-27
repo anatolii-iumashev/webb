@@ -1,0 +1,73 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_test_8)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+
+<!-- H2 heading -->
+<rect x="115" y="46" width="220" height="8" rx="2" fill="#303030"/>
+
+<!-- Filter tabs -->
+<rect x="120" y="66" width="30" height="18" rx="6" fill="#303030"/>
+<text x="135" y="79" font-size="7" text-anchor="middle" fill="white">All</text>
+<rect x="156" y="66" width="60" height="18" rx="6" fill="white" stroke="#D0D0D8"/>
+<text x="186" y="79" font-size="7" text-anchor="middle" fill="#525252">Developers</text>
+<rect x="222" y="66" width="55" height="18" rx="6" fill="white" stroke="#D0D0D8"/>
+<text x="249" y="79" font-size="7" text-anchor="middle" fill="#525252">Managers</text>
+<rect x="283" y="66" width="55" height="18" rx="6" fill="white" stroke="#D0D0D8"/>
+<text x="310" y="79" font-size="7" text-anchor="middle" fill="#525252">Executives</text>
+
+<!-- Card 1 -->
+<rect x="47" y="96" width="115" height="134" rx="8" fill="white" stroke="#E8E8EC"/>
+<!-- Role badge -->
+<rect x="60" y="106" width="48" height="12" rx="4" fill="#E8F0FF"/>
+<text x="84" y="115" font-size="6" text-anchor="middle" fill="#2563EB">DEVELOPER</text>
+<!-- Stars -->
+<text x="60" y="134" font-size="9" fill="#F59E0B">★★★★★</text>
+<!-- Quote -->
+<rect x="60" y="148" width="88" height="2.5" rx="1.25" fill="#525252"/>
+<rect x="60" y="154" width="88" height="2.5" rx="1.25" fill="#525252"/>
+<rect x="60" y="160" width="70" height="2.5" rx="1.25" fill="#525252"/>
+<!-- Author -->
+<circle cx="70" cy="188" r="8" fill="#E2E2E6"/>
+<circle cx="70" cy="188" r="8" stroke="#D0D0D8"/>
+<text x="70" y="191" font-size="6" text-anchor="middle" fill="#A0A0A8">👤</text>
+<rect x="83" y="183" width="65" height="3" rx="1.5" fill="#303030"/>
+<rect x="83" y="189" width="50" height="2.5" rx="1.25" fill="#A0A0A8"/>
+
+<!-- Card 2 -->
+<rect x="168" y="96" width="115" height="134" rx="8" fill="white" stroke="#E8E8EC"/>
+<rect x="181" y="106" width="42" height="12" rx="4" fill="#FFF0E8"/>
+<text x="202" y="115" font-size="6" text-anchor="middle" fill="#EA580C">MANAGER</text>
+<text x="181" y="134" font-size="9" fill="#F59E0B">★★★★★</text>
+<rect x="181" y="148" width="88" height="2.5" rx="1.25" fill="#525252"/>
+<rect x="181" y="154" width="88" height="2.5" rx="1.25" fill="#525252"/>
+<rect x="181" y="160" width="75" height="2.5" rx="1.25" fill="#525252"/>
+<circle cx="191" cy="188" r="8" fill="#E2E2E6"/>
+<circle cx="191" cy="188" r="8" stroke="#D0D0D8"/>
+<text x="191" y="191" font-size="6" text-anchor="middle" fill="#A0A0A8">👤</text>
+<rect x="204" y="183" width="65" height="3" rx="1.5" fill="#303030"/>
+<rect x="204" y="189" width="50" height="2.5" rx="1.25" fill="#A0A0A8"/>
+
+<!-- Card 3 -->
+<rect x="289" y="96" width="115" height="134" rx="8" fill="white" stroke="#E8E8EC"/>
+<rect x="302" y="106" width="50" height="12" rx="4" fill="#E8FFE8"/>
+<text x="327" y="115" font-size="6" text-anchor="middle" fill="#16A34A">EXECUTIVE</text>
+<text x="302" y="134" font-size="9" fill="#F59E0B">★★★★★</text>
+<rect x="302" y="148" width="88" height="2.5" rx="1.25" fill="#525252"/>
+<rect x="302" y="154" width="88" height="2.5" rx="1.25" fill="#525252"/>
+<rect x="302" y="160" width="65" height="2.5" rx="1.25" fill="#525252"/>
+<circle cx="312" cy="188" r="8" fill="#E2E2E6"/>
+<circle cx="312" cy="188" r="8" stroke="#D0D0D8"/>
+<text x="312" y="191" font-size="6" text-anchor="middle" fill="#A0A0A8">👤</text>
+<rect x="325" y="183" width="65" height="3" rx="1.5" fill="#303030"/>
+<rect x="325" y="189" width="50" height="2.5" rx="1.25" fill="#A0A0A8"/>
+</g>
+<defs>
+<clipPath id="clip0_test_8"><rect width="451.33" height="281" fill="white"/></clipPath>
+</defs>
+</svg>

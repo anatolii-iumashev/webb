@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <!-- Header -->
+  <rect x="120" y="10" width="160" height="7" rx="3.5" fill="#94a3b8"/>
+  <!-- Segment tabs -->
+  <rect x="120" y="25" width="52" height="16" rx="8" fill="#3b82f6"/>
+  <text x="146" y="36" font-size="6" fill="#fff" font-weight="bold" text-anchor="middle">Product</text>
+  <rect x="178" y="25" width="52" height="16" rx="8" fill="#e2e8f0"/>
+  <text x="204" y="36" font-size="6" fill="#64748b" font-weight="bold" text-anchor="middle">Engineering</text>
+  <rect x="236" y="25" width="40" height="16" rx="8" fill="#e2e8f0"/>
+  <text x="256" y="36" font-size="6" fill="#64748b" font-weight="bold" text-anchor="middle">Design</text>
+  <!-- Main card with mockup -->
+  <rect x="14" y="48" width="230" height="158" rx="8" fill="#fff" stroke="#e2e8f0"/>
+  <!-- Mockup header -->
+  <rect x="26" y="56" width="206" height="20" rx="4" fill="#1e293b"/>
+  <circle cx="42" cy="66" r="3" fill="#ef4444"/>
+  <circle cx="52" cy="66" r="3" fill="#f59e0b"/>
+  <circle cx="62" cy="66" r="3" fill="#10b981"/>
+  <rect x="80" y="60" width="100" height="12" rx="3" fill="#334155"/>
+  <!-- Mockup content -->
+  <rect x="26" y="82" width="206" height="112" rx="4" fill="#f1f5f9"/>
+  <rect x="38" y="92" width="60" height="5" rx="2.5" fill="#3b82f6"/>
+  <rect x="38" y="102" width="182" height="4" rx="2" fill="#cbd5e1"/>
+  <rect x="38" y="110" width="160" height="4" rx="2" fill="#cbd5e1"/>
+  <rect x="38" y="120" width="100" height="20" rx="4" fill="#3b82f6"/>
+  <rect x="38" y="150" width="182" height="30" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <!-- Right features -->
+  <rect x="258" y="48" width="128" height="48" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="276" cy="64" r="5" fill="#3b82f6"/>
+  <rect x="288" y="60" width="80" height="4" rx="2" fill="#334155"/>
+  <rect x="288" y="68" width="70" height="3" rx="1.5" fill="#94a3b8"/>
+
+  <rect x="258" y="104" width="128" height="48" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="276" cy="120" r="5" fill="#10b981"/>
+  <rect x="288" y="116" width="80" height="4" rx="2" fill="#334155"/>
+  <rect x="288" y="124" width="70" height="3" rx="1.5" fill="#94a3b8"/>
+
+  <rect x="258" y="158" width="128" height="48" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="276" cy="174" r="5" fill="#f59e0b"/>
+  <rect x="288" y="170" width="80" height="4" rx="2" fill="#334155"/>
+  <rect x="288" y="178" width="70" height="3" rx="1.5" fill="#94a3b8"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_n2)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<!-- navbar -->
+<rect x="33.5" y="29.5" width="384" height="36" rx="11.5" fill="white"/>
+<rect x="33.5" y="53.5" width="384" height="12" fill="white"/>
+<line x1="33.5" y1="65.5" x2="417.5" y2="65.5" stroke="#E2E2E6" stroke-width=".8"/>
+<!-- logo -->
+<rect x="55" y="37" width="22" height="22" rx="5" fill="#303030"/>
+<text x="85" y="50" font-family="sans-serif" font-size="10" font-weight="600" fill="#303030">Logo</text>
+<!-- nav items with dropdown indicators -->
+<text x="195" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#525252">Products ▾</text>
+<text x="265" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#525252">Resources ▾</text>
+<text x="340" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#525252">Company ▾</text>
+<!-- dropdown open for Products -->
+<rect x="153" y="68" width="120" height="72" rx="6" fill="white" stroke="#E2E2E6" stroke-width="1"/>
+<text x="165" y="86" font-family="sans-serif" font-size="8" font-weight="600" fill="#303030">Product A</text>
+<text x="165" y="100" font-family="sans-serif" font-size="7" fill="#8E8E93">Overview</text>
+<text x="165" y="118" font-family="sans-serif" font-size="8" font-weight="600" fill="#303030">Product B</text>
+<text x="165" y="132" font-family="sans-serif" font-size="7" fill="#8E8E93">Analytics</text>
+<!-- content -->
+<rect x="55" y="155" width="341" height="80" rx="6" fill="#F3F4F6"/>
+</g>
+<defs><clipPath id="clip_n2"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

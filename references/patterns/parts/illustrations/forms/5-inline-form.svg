@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="400" height="120">
+  <rect width="400" height="120" fill="#f8fafc" rx="8"/>
+  <text x="200" y="30" text-anchor="middle" font-size="13" fill="#475569" font-family="sans-serif" font-weight="600">Subscribe to our newsletter</text>
+  <text x="200" y="48" text-anchor="middle" font-size="9" fill="#94a3b8" font-family="sans-serif">No spam. Unsubscribe anytime.</text>
+  <rect x="40" y="60" width="220" height="32" fill="white" rx="6" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="50" y="80" font-size="9" fill="#94a3b8" font-family="sans-serif">Enter your email</text>
+  <rect x="268" y="60" width="92" height="32" fill="#4338ca" rx="6"/>
+  <text x="314" y="80" text-anchor="middle" font-size="10" fill="white" font-family="sans-serif" font-weight="600">Subscribe</text>
+</svg>

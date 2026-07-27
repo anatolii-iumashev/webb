@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#f8fafc" rx="8"/>
+  <rect x="12" y="12" width="118" height="216" fill="white" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="12" y="12" width="118" height="80" fill="#c7d2fe" rx="8"/>
+  <text x="71" y="56" text-anchor="middle" font-size="10" fill="#4338ca" font-family="sans-serif">Image</text>
+  <text x="71" y="108" text-anchor="middle" font-size="10" fill="#1e293b" font-family="sans-serif" font-weight="600">Article Title</text>
+  <circle cx="40" cy="150" r="10" fill="#94a3b8"/>
+  <text x="56" y="154" font-size="8" fill="#64748b" font-family="sans-serif">Author Name</text>
+  <text x="56" y="166" font-size="7" fill="#94a3b8" font-family="sans-serif">May 15 · 5 min read</text>
+  <rect x="140" y="12" width="118" height="216" fill="white" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="140" y="12" width="118" height="80" fill="#bbf7d0" rx="8"/>
+  <text x="199" y="56" text-anchor="middle" font-size="10" fill="#166534" font-family="sans-serif">Image</text>
+  <text x="199" y="108" text-anchor="middle" font-size="10" fill="#1e293b" font-family="sans-serif" font-weight="600">Article Title</text>
+  <circle cx="168" cy="150" r="10" fill="#94a3b8"/>
+  <text x="184" y="154" font-size="8" fill="#64748b" font-family="sans-serif">Author Name</text>
+  <text x="184" y="166" font-size="7" fill="#94a3b8" font-family="sans-serif">May 14 · 8 min read</text>
+  <rect x="268" y="12" width="120" height="216" fill="white" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="268" y="12" width="120" height="80" fill="#fde68a" rx="8"/>
+  <text x="328" y="56" text-anchor="middle" font-size="10" fill="#854d0e" font-family="sans-serif">Image</text>
+  <text x="328" y="108" text-anchor="middle" font-size="10" fill="#1e293b" font-family="sans-serif" font-weight="600">Article Title</text>
+  <circle cx="296" cy="150" r="10" fill="#94a3b8"/>
+  <text x="312" y="154" font-size="8" fill="#64748b" font-family="sans-serif">Author Name</text>
+  <text x="312" y="166" font-size="7" fill="#94a3b8" font-family="sans-serif">May 13 · 3 min read</text>
+</svg>

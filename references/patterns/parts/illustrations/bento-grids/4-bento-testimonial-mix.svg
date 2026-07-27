@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#f8fafc" rx="8"/>
+  <rect x="10" y="10" width="235" height="120" fill="#e0e7ff" rx="10" stroke="#c7d2fe" stroke-width="1.5"/>
+  <text x="127" y="50" text-anchor="middle" font-size="18" fill="#4338ca" font-family="sans-serif">⭐⭐⭐⭐⭐</text>
+  <text x="127" y="70" text-anchor="middle" font-size="12" fill="#4338ca" font-family="sans-serif" font-weight="600">"Best tool we've used!"</text>
+  <text x="127" y="90" text-anchor="middle" font-size="10" fill="#6366f1" font-family="sans-serif">Sarah L. · CTO at Acme</text>
+  <rect x="255" y="10" width="135" height="120" fill="#fce7f3" rx="10" stroke="#f9a8d4" stroke-width="1.5"/>
+  <text x="322" y="50" text-anchor="middle" font-size="10" fill="#be185d" font-family="sans-serif">🏢 🏢 🏢</text>
+  <text x="322" y="70" text-anchor="middle" font-size="11" fill="#be185d" font-family="sans-serif" font-weight="600">Trusted by</text>
+  <text x="322" y="90" text-anchor="middle" font-size="14" fill="#be185d" font-family="sans-serif" font-weight="700">10,000+ teams</text>
+  <rect x="10" y="140" width="135" height="110" fill="#dcfce7" rx="10" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="77" y="180" text-anchor="middle" font-size="13" fill="#166534" font-family="sans-serif" font-weight="700">99.9%</text>
+  <text x="77" y="200" text-anchor="middle" font-size="11" fill="#166534" font-family="sans-serif">Uptime SLA</text>
+  <rect x="155" y="140" width="235" height="110" fill="#fef9c3" rx="10" stroke="#fde68a" stroke-width="1.5"/>
+  <text x="272" y="180" text-anchor="middle" font-size="12" fill="#854d0e" font-family="sans-serif" font-weight="600">⭐⭐⭐⭐⭐</text>
+  <text x="272" y="200" text-anchor="middle" font-size="11" fill="#854d0e" font-family="sans-serif">"Incredible support"</text>
+  <text x="272" y="220" text-anchor="middle" font-size="10" fill="#a16207" font-family="sans-serif">Mark D. · Developer</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#f8fafc" rx="8"/>
+  <text x="200" y="22" text-anchor="middle" font-size="13" fill="#475569" font-family="sans-serif" font-weight="600">From our blog</text>
+  <rect x="12" y="34" width="118" height="218" fill="white" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="12" y="34" width="118" height="80" fill="#c7d2fe" rx="8"/>
+  <text x="71" y="78" text-anchor="middle" font-size="10" fill="#4338ca" font-family="sans-serif">Image</text>
+  <rect x="20" y="122" width="52" height="16" fill="#e0e7ff" rx="4"/>
+  <text x="46" y="133" text-anchor="middle" font-size="7" fill="#4338ca" font-family="sans-serif">Design</text>
+  <text x="20" y="150" font-size="9" fill="#1e293b" font-family="sans-serif" font-weight="600">UI Trends 2025</text>
+  <text x="20" y="170" font-size="7" fill="#94a3b8" font-family="sans-serif">May 15 · 5 min read</text>
+  <rect x="140" y="34" width="118" height="218" fill="white" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="140" y="34" width="118" height="80" fill="#bbf7d0" rx="8"/>
+  <text x="199" y="78" text-anchor="middle" font-size="10" fill="#166534" font-family="sans-serif">Image</text>
+  <rect x="148" y="122" width="66" height="16" fill="#dcfce7" rx="4"/>
+  <text x="181" y="133" text-anchor="middle" font-size="7" fill="#166534" font-family="sans-serif">Engineering</text>
+  <text x="148" y="150" font-size="9" fill="#1e293b" font-family="sans-serif" font-weight="600">Scaling PostgreSQL</text>
+  <text x="148" y="170" font-size="7" fill="#94a3b8" font-family="sans-serif">May 14 · 8 min read</text>
+  <rect x="268" y="34" width="120" height="218" fill="white" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="268" y="34" width="120" height="80" fill="#fde68a" rx="8"/>
+  <text x="328" y="78" text-anchor="middle" font-size="10" fill="#854d0e" font-family="sans-serif">Image</text>
+  <rect x="276" y="122" width="58" height="16" fill="#fef9c3" rx="4"/>
+  <text x="305" y="133" text-anchor="middle" font-size="7" fill="#854d0e" font-family="sans-serif">Product</text>
+  <text x="276" y="150" font-size="9" fill="#1e293b" font-family="sans-serif" font-weight="600">Launching v2.0</text>
+  <text x="276" y="170" font-size="7" fill="#94a3b8" font-family="sans-serif">May 13 · 3 min read</text>
+</svg>

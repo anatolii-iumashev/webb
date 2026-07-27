@@ -1,0 +1,35 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_sp10)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<circle cx="165" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="172" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="179" cy="49" r="2.5" fill="#C5C5CC"/>
+<!-- bento grid -->
+<!-- testimonial -->
+<rect x="55" y="64" width="185" height="56" rx="6" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="147" y="81" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#525252" font-style="italic">"Amazing product —</text>
+<text x="147" y="92" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#525252" font-style="italic">a game changer!"</text>
+<text x="147" y="110" text-anchor="middle" font-family="sans-serif" font-size="5.5" fill="#8E8E93">— Sarah L., VP at DataInc</text>
+<!-- stats -->
+<rect x="252" y="64" width="59" height="56" rx="6" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="281" y="82" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#303030">10M+</text>
+<text x="281" y="99" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#8E8E93">Users</text>
+<rect x="320" y="64" width="72" height="56" rx="6" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="356" y="82" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#303030">99.9%</text>
+<text x="356" y="99" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#8E8E93">Uptime</text>
+<!-- logo row -->
+<rect x="55" y="130" width="200" height="36" rx="6" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="155" y="152" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">🔷 Stripe  🔶 Shopify  ⬛ Airbnb</text>
+<!-- awards -->
+<rect x="268" y="130" width="124" height="36" rx="6" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="330" y="152" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">🏆 G2 Leader · 2025</text>
+<!-- second testimonial row -->
+<rect x="55" y="176" width="310" height="36" rx="6" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="210" y="198" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#525252">"5/5 — Best decision we made this year." — Forbes</text>
+</g>
+<defs><clipPath id="clip0_sp10"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

@@ -1,0 +1,31 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_f5)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<!-- page content -->
+<rect x="55" y="42" width="341" height="60" rx="6" fill="#F3F4F6"/>
+<!-- footer with contact -->
+<rect x="55" y="120" width="341" height="120" rx="6" fill="#1A1A2E"/>
+<!-- contact info column -->
+<text x="70" y="140" font-family="sans-serif" font-size="8" font-weight="600" fill="white">Contact</text>
+<text x="70" y="156" font-family="sans-serif" font-size="6" fill="#8E8EA0">📍 123 Main St, Suite 100</text>
+<text x="70" y="170" font-family="sans-serif" font-size="6" fill="#8E8EA0">San Francisco, CA 94105</text>
+<text x="70" y="186" font-family="sans-serif" font-size="6" fill="#8E8EA0">📞 +1 (555) 123-4567</text>
+<text x="70" y="200" font-family="sans-serif" font-size="6" fill="#8E8EA0">✉️ hello@company.com</text>
+<!-- link columns -->
+<text x="220" y="140" font-family="sans-serif" font-size="8" font-weight="600" fill="white">Quick Links</text>
+<text x="220" y="156" font-family="sans-serif" font-size="6" fill="#8E8EA0">About</text>
+<text x="220" y="170" font-family="sans-serif" font-size="6" fill="#8E8EA0">Services</text>
+<text x="220" y="184" font-family="sans-serif" font-size="6" fill="#8E8EA0">Blog</text>
+<!-- map pin hint -->
+<rect x="310" y="140" width="70" height="50" rx="4" fill="#2D2D4A"/>
+<text x="345" y="168" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#8E8EA0">📍 Map</text>
+<text x="225" y="228" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#8E8EA0">© 2025 Company. All rights reserved.</text>
+</g>
+<defs><clipPath id="clip_f5"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

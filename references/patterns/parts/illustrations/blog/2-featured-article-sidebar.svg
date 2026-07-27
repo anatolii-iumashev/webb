@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#f8fafc" rx="8"/>
+  <rect x="8" y="8" width="250" height="224" fill="white" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="8" y="8" width="250" height="120" fill="#c7d2fe" rx="8"/>
+  <text x="133" y="72" text-anchor="middle" font-size="14" fill="#4338ca" font-family="sans-serif">Featured Image</text>
+  <rect x="16" y="136" width="62" height="16" fill="#e0e7ff" rx="4"/>
+  <text x="47" y="147" text-anchor="middle" font-size="7" fill="#4338ca" font-family="sans-serif">TECHNOLOGY</text>
+  <text x="16" y="165" font-size="12" fill="#1e293b" font-family="sans-serif" font-weight="600">The Future of AI in 2025</text>
+  <text x="16" y="183" font-size="9" fill="#64748b" font-family="sans-serif">Exploring how AI transforms industries</text>
+  <text x="16" y="202" font-size="8" fill="#94a3b8" font-family="sans-serif">By John Doe · May 15, 2025</text>
+  <rect x="266" y="8" width="126" height="224" fill="white" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="329" y="24" text-anchor="middle" font-size="9" fill="#64748b" font-family="sans-serif" font-weight="600">Recent</text>
+  <line x1="276" y1="32" x2="382" y2="32" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="276" y="54" font-size="9" fill="#1e293b" font-family="sans-serif" font-weight="600">Article 2</text>
+  <text x="276" y="68" font-size="7" fill="#94a3b8" font-family="sans-serif">May 14, 2025</text>
+  <line x1="276" y1="78" x2="382" y2="78" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="276" y="98" font-size="9" fill="#1e293b" font-family="sans-serif" font-weight="600">Article 3</text>
+  <text x="276" y="112" font-size="7" fill="#94a3b8" font-family="sans-serif">May 13, 2025</text>
+  <line x1="276" y1="122" x2="382" y2="122" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="276" y="142" font-size="9" fill="#1e293b" font-family="sans-serif" font-weight="600">Article 4</text>
+  <text x="276" y="156" font-size="7" fill="#94a3b8" font-family="sans-serif">May 12, 2025</text>
+  <line x1="276" y1="166" x2="382" y2="166" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="276" y="186" font-size="9" fill="#1e293b" font-family="sans-serif" font-weight="600">Article 5</text>
+  <text x="276" y="200" font-size="7" fill="#94a3b8" font-family="sans-serif">May 11, 2025</text>
+</svg>

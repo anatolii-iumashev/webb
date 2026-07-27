@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" fill="none" stroke="#94a3b8" stroke-width="2">
+  <rect x="0" y="0" width="480" height="160" rx="8" fill="#f8fafc"/>
+  <!-- Heading -->
+  <rect x="80" y="20" width="320" height="14" rx="4" fill="#e2e8f0" stroke="none"/>
+  <rect x="120" y="40" width="240" height="8" rx="3" fill="#f1f5f9" stroke="none"/>
+  <!-- Button -->
+  <rect x="176" y="60" width="128" height="32" rx="8" fill="#3b82f6" stroke="none"/>
+  <!-- Avatar row -->
+  <circle cx="200" cy="112" r="12" fill="#cbd5e1" stroke="none"/>
+  <circle cx="220" cy="112" r="12" fill="#cbd5e1" stroke="none"/>
+  <circle cx="240" cy="112" r="12" fill="#cbd5e1" stroke="none"/>
+  <circle cx="260" cy="112" r="12" fill="#cbd5e1" stroke="none"/>
+  <rect x="280" y="102" width="120" height="8" rx="3" fill="#e2e8f0" stroke="none"/>
+  <!-- Stars -->
+  <rect x="186" y="134" width="60" height="6" rx="2" fill="#fbbf24" stroke="none"/>
+</svg>

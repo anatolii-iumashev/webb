@@ -1,0 +1,35 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_f8)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<!-- page content -->
+<rect x="55" y="42" width="341" height="30" rx="6" fill="#F3F4F6"/>
+<!-- sitemap footer -->
+<rect x="55" y="84" width="341" height="155" rx="6" fill="#F3F4F6"/>
+<text x="70" y="100" font-family="sans-serif" font-size="8" font-weight="600" fill="#303030">Sitemap</text>
+<!-- sitemap columns -->
+<text x="70" y="118" font-family="sans-serif" font-size="7" font-weight="600" fill="#525252">Home</text>
+<text x="80" y="130" font-family="sans-serif" font-size="6" fill="#8E8E93">→ About Us</text>
+<text x="80" y="142" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Mission</text>
+<text x="80" y="154" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Team</text>
+<text x="70" y="170" font-family="sans-serif" font-size="7" font-weight="600" fill="#525252">Products</text>
+<text x="80" y="182" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Platform</text>
+<text x="80" y="194" font-family="sans-serif" font-size="6" fill="#8E8E93">→ API</text>
+<text x="80" y="206" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Pricing</text>
+<text x="200" y="118" font-family="sans-serif" font-size="7" font-weight="600" fill="#525252">Resources</text>
+<text x="210" y="130" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Blog</text>
+<text x="210" y="142" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Documentation</text>
+<text x="210" y="154" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Help Center</text>
+<text x="210" y="166" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Community</text>
+<text x="200" y="182" font-family="sans-serif" font-size="7" font-weight="600" fill="#525252">Legal</text>
+<text x="210" y="194" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Privacy Policy</text>
+<text x="210" y="206" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Terms of Service</text>
+<text x="210" y="218" font-family="sans-serif" font-size="6" fill="#8E8E93">→ Cookie Policy</text>
+</g>
+<defs><clipPath id="clip_f8"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

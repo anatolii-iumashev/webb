@@ -1,0 +1,47 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_f8)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<circle cx="165" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="172" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="179" cy="49" r="2.5" fill="#C5C5CC"/>
+<rect x="130" y="60" width="191" height="5" rx="2.5" fill="#E2E2E6"/>
+<rect x="155" y="72" width="141" height="5" rx="2.5" fill="#E2E2E6"/>
+<!-- card row 1 -->
+<rect x="55" y="88" width="182" height="58" rx="7" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<circle cx="72" cy="109" r="8" fill="#E2E2E6"/>
+<text x="72" y="113" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#525252">🚀</text>
+<text x="88" y="108" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#303030">Getting Started</text>
+<rect x="88" y="116" width="130" height="3" rx="1.5" fill="#E2E2E6"/>
+<rect x="88" y="123" width="110" height="3" rx="1.5" fill="#E2E2E6"/>
+<rect x="88" y="130" width="90" height="3" rx="1.5" fill="#E2E2E6"/>
+
+<rect x="247" y="88" width="182" height="58" rx="7" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<circle cx="264" cy="109" r="8" fill="#E2E2E6"/>
+<text x="264" y="113" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#525252">💳</text>
+<text x="280" y="108" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#303030">Billing &amp; Plans</text>
+<rect x="280" y="116" width="130" height="3" rx="1.5" fill="#E2E2E6"/>
+<rect x="280" y="123" width="110" height="3" rx="1.5" fill="#E2E2E6"/>
+<rect x="280" y="130" width="90" height="3" rx="1.5" fill="#E2E2E6"/>
+<!-- card row 2 -->
+<rect x="55" y="154" width="182" height="58" rx="7" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<circle cx="72" cy="175" r="8" fill="#E2E2E6"/>
+<text x="72" y="179" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#525252">🔒</text>
+<text x="88" y="174" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#303030">Security &amp; Privacy</text>
+<rect x="88" y="182" width="130" height="3" rx="1.5" fill="#E2E2E6"/>
+<rect x="88" y="189" width="110" height="3" rx="1.5" fill="#E2E2E6"/>
+<rect x="88" y="196" width="90" height="3" rx="1.5" fill="#E2E2E6"/>
+
+<rect x="247" y="154" width="182" height="58" rx="7" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="0.8"/>
+<circle cx="264" cy="175" r="8" fill="#E2E2E6"/>
+<text x="264" y="179" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#525252">💬</text>
+<text x="280" y="174" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#303030">Support &amp; Help</text>
+<rect x="280" y="182" width="130" height="3" rx="1.5" fill="#E2E2E6"/>
+<rect x="280" y="189" width="110" height="3" rx="1.5" fill="#E2E2E6"/>
+<rect x="280" y="196" width="90" height="3" rx="1.5" fill="#E2E2E6"/>
+</g>
+<defs><clipPath id="clip0_f8"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

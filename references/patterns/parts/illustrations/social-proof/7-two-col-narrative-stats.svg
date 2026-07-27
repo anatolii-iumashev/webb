@@ -1,0 +1,33 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_sp7)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<circle cx="165" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="172" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="179" cy="49" r="2.5" fill="#C5C5CC"/>
+<!-- 2 column narrative -->
+<rect x="55" y="68" width="162" height="4" rx="2" fill="#E2E2E6"/>
+<rect x="55" y="78" width="145" height="4" rx="2" fill="#E2E2E6"/>
+<rect x="55" y="88" width="130" height="4" rx="2" fill="#E2E2E6"/>
+<rect x="235" y="68" width="162" height="4" rx="2" fill="#E2E2E6"/>
+<rect x="235" y="78" width="150" height="4" rx="2" fill="#E2E2E6"/>
+<rect x="235" y="88" width="140" height="4" rx="2" fill="#E2E2E6"/>
+<!-- stats row -->
+<text x="125" y="122" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#303030">10M+</text>
+<text x="125" y="138" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Downloads</text>
+<line x1="170" y1="108" x2="170" y2="144" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="225" y="122" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#303030">99.9%</text>
+<text x="225" y="138" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Uptime</text>
+<line x1="280" y1="108" x2="280" y2="144" stroke="#E2E2E6" stroke-width="0.8"/>
+<text x="340" y="122" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#303030">500+</text>
+<text x="340" y="138" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Integrations</text>
+<line x1="80" y1="147" x2="372" y2="147" stroke="#E2E2E6" stroke-width="0.8"/>
+<!-- CTA -->
+<rect x="165" y="168" width="121" height="24" rx="5" fill="#303030"/>
+<text x="225" y="184" text-anchor="middle" font-family="sans-serif" font-size="8" fill="white">Start free trial →</text>
+</g>
+<defs><clipPath id="clip0_sp7"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#f8fafc" rx="8"/>
+  <rect x="60" y="16" width="280" height="248" fill="white" rx="10" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="200" y="42" text-anchor="middle" font-size="13" fill="#1e293b" font-family="sans-serif" font-weight="600">Contact Us</text>
+  <text x="80" y="64" font-size="9" fill="#475569" font-family="sans-serif" font-weight="500">Name</text>
+  <rect x="80" y="68" width="240" height="28" fill="#f8fafc" rx="5" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="88" y="86" font-size="9" fill="#94a3b8" font-family="sans-serif">Your name</text>
+  <text x="80" y="110" font-size="9" fill="#475569" font-family="sans-serif" font-weight="500">Email</text>
+  <rect x="80" y="114" width="240" height="28" fill="#f8fafc" rx="5" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="88" y="132" font-size="9" fill="#94a3b8" font-family="sans-serif">you@example.com</text>
+  <text x="80" y="156" font-size="9" fill="#475569" font-family="sans-serif" font-weight="500">Subject</text>
+  <rect x="80" y="160" width="240" height="28" fill="#f8fafc" rx="5" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="88" y="178" font-size="9" fill="#94a3b8" font-family="sans-serif">Subject</text>
+  <text x="80" y="202" font-size="9" fill="#475569" font-family="sans-serif" font-weight="500">Message</text>
+  <rect x="80" y="206" width="240" height="36" fill="#f8fafc" rx="5" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="88" y="226" font-size="9" fill="#94a3b8" font-family="sans-serif">Your message...</text>
+  <rect x="170" y="248" width="60" height="8" rx="4" fill="#e2e8f0"/>
+</svg>

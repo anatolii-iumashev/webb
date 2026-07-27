@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" fill="none" stroke="#94a3b8" stroke-width="2">
+  <rect x="0" y="0" width="480" height="100" rx="0" fill="#f8fafc"/>
+  <!-- Subtle divider -->
+  <line x1="0" y1="0" x2="480" y2="0" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Text -->
+  <rect x="40" y="30" width="280" height="12" rx="4" fill="#e2e8f0" stroke="none"/>
+  <rect x="40" y="48" width="200" height="8" rx="3" fill="#f1f5f9" stroke="none"/>
+  <!-- Small button far right -->
+  <rect x="360" y="32" width="88" height="34" rx="8" fill="#3b82f6" stroke="none"/>
+</svg>

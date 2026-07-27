@@ -1,0 +1,24 @@
+<svg width="452" height="260" viewBox="0 0 452 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="452" height="260" fill="#F4F4F6"/>
+<rect x="28" y="12" width="396" height="236" rx="12" fill="white" stroke="#E2E0E0"/>
+<rect x="156" y="34" width="140" height="4" rx="2" fill="#A0A0A0"/>
+<!-- left: logos row -->
+<rect x="58" y="60" width="48" height="34" rx="6" fill="#E8E8EC"/><rect x="64" y="67" width="36" height="20" rx="4" fill="#D0D0D6"/>
+<rect x="116" y="60" width="48" height="34" rx="6" fill="#E8E8EC"/><rect x="122" y="67" width="36" height="20" rx="4" fill="#D0D0D6"/>
+<rect x="174" y="60" width="48" height="34" rx="6" fill="#E8E8EC"/><rect x="180" y="67" width="36" height="20" rx="4" fill="#D0D0D6"/>
+<rect x="58" y="102" width="48" height="34" rx="6" fill="#E8E8EC"/><rect x="64" y="109" width="36" height="20" rx="4" fill="#D0D0D6"/>
+<rect x="116" y="102" width="48" height="34" rx="6" fill="#E8E8EC"/><rect x="122" y="109" width="36" height="20" rx="4" fill="#D0D0D6"/>
+<rect x="174" y="102" width="48" height="34" rx="6" fill="#E8E8EC"/><rect x="180" y="109" width="36" height="20" rx="4" fill="#D0D0D6"/>
+<!-- divider -->
+<line x1="252" y1="60" x2="252" y2="200" stroke="#E2E0E0" stroke-width="1"/>
+<!-- right: stats -->
+<rect x="278" y="72" width="120" height="42" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<text x="338" y="88" text-anchor="middle" font-size="14" fill="#303030" font-family="sans-serif" font-weight="bold">99.9%</text>
+<text x="338" y="104" text-anchor="middle" font-size="7" fill="#909090" font-family="sans-serif">Uptime SLA</text>
+<rect x="278" y="126" width="120" height="42" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<text x="338" y="142" text-anchor="middle" font-size="14" fill="#303030" font-family="sans-serif" font-weight="bold">4.8/5</text>
+<text x="338" y="158" text-anchor="middle" font-size="7" fill="#909090" font-family="sans-serif">Avg Rating</text>
+<rect x="278" y="180" width="120" height="42" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<text x="338" y="196" text-anchor="middle" font-size="14" fill="#303030" font-family="sans-serif" font-weight="bold">NPS 78</text>
+<text x="338" y="212" text-anchor="middle" font-size="7" fill="#909090" font-family="sans-serif">Net Promoter</text>
+</svg>

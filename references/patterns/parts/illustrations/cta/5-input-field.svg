@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 140" fill="none" stroke="#94a3b8" stroke-width="2">
+  <rect x="0" y="0" width="480" height="140" rx="8" fill="#f8fafc"/>
+  <!-- Heading -->
+  <rect x="80" y="20" width="320" height="14" rx="4" fill="#e2e8f0" stroke="none"/>
+  <rect x="120" y="40" width="240" height="8" rx="3" fill="#f1f5f9" stroke="none"/>
+  <!-- Email input -->
+  <rect x="80" y="64" width="220" height="36" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="96" y="76" width="100" height="10" rx="3" fill="#e2e8f0" stroke="none"/>
+  <!-- Submit button -->
+  <rect x="312" y="64" width="88" height="36" rx="8" fill="#3b82f6" stroke="none"/>
+</svg>

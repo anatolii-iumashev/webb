@@ -1,0 +1,49 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_test_5)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+
+<!-- H2 heading -->
+<rect x="110" y="46" width="231" height="8" rx="2" fill="#303030"/>
+
+<!-- Video card 1 -->
+<rect x="53" y="72" width="175" height="130" rx="8" fill="#303030"/>
+<!-- Play button -->
+<circle cx="140" cy="117" r="18" fill="white" fill-opacity="0.9"/>
+<polygon points="147,110 147,124 158,117" fill="#303030"/>
+<!-- Bottom overlay gradient rectangle -->
+<rect x="53" y="162" width="175" height="40" rx="8" fill="url(#grad)" fill-opacity="0.7"/>
+<rect x="53" y="162" width="175" height="40" fill="black" fill-opacity="0.4"/>
+<rect x="65" y="172" width="140" height="4" rx="2" fill="white" fill-opacity="0.8"/>
+<rect x="65" y="180" width="100" height="3" rx="1.5" fill="white" fill-opacity="0.5"/>
+
+<!-- Duration badge -->
+<rect x="193" y="79" width="28" height="12" rx="4" fill="black" fill-opacity="0.6"/>
+<text x="207" y="88" font-size="7" text-anchor="middle" fill="white" fill-opacity="0.9">2:34</text>
+
+<!-- Video card 2 -->
+<rect x="238" y="72" width="175" height="130" rx="8" fill="#525252"/>
+<circle cx="326" cy="117" r="18" fill="white" fill-opacity="0.9"/>
+<polygon points="333,110 333,124 344,117" fill="#525252"/>
+<rect x="238" y="162" width="175" height="40" fill="black" fill-opacity="0.4"/>
+<rect x="250" y="172" width="140" height="4" rx="2" fill="white" fill-opacity="0.8"/>
+<rect x="250" y="180" width="100" height="3" rx="1.5" fill="white" fill-opacity="0.5"/>
+<rect x="378" y="79" width="28" height="12" rx="4" fill="black" fill-opacity="0.6"/>
+<text x="392" y="88" font-size="7" text-anchor="middle" fill="white" fill-opacity="0.9">1:52</text>
+
+<!-- Bottom text -->
+<rect x="140" y="218" width="170" height="4" rx="2" fill="#A0A0A8"/>
+
+<defs>
+<linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="black" stop-opacity="0"/>
+  <stop offset="100%" stop-color="black" stop-opacity="0.7"/>
+</linearGradient>
+<clipPath id="clip0_test_5"><rect width="451.33" height="281" fill="white"/></clipPath>
+</defs>
+</svg>

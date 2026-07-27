@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <rect width="800" height="400" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <!-- Header -->
+  <rect x="200" y="15" width="400" height="18" rx="9" fill="#334155"/>
+  <rect x="260" y="40" width="280" height="10" rx="5" fill="#94a3b8"/>
+  <!-- Bento grid -->
+  <!-- Large featured card (top-left, spans 2 cols) -->
+  <rect x="40" y="65" width="420" height="190" rx="8" fill="#dbeafe"/>
+  <rect x="60" y="90" width="120" height="12" rx="6" fill="#3b82f6"/>
+  <rect x="60" y="112" width="300" height="18" rx="4" fill="#1e40af"/>
+  <rect x="60" y="140" width="260" height="10" rx="5" fill="#60a5fa"/>
+  <rect x="60" y="158" width="220" height="10" rx="5" fill="#60a5fa"/>
+  <!-- CTA in featured -->
+  <rect x="60" y="200" width="120" height="32" rx="16" fill="#3b82f6"/>
+  <rect x="76" y="211" width="88" height="10" rx="5" fill="#fff"/>
+  <!-- Top-right card -->
+  <rect x="480" y="65" width="280" height="85" rx="8" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="500" y="85" width="220" height="12" rx="6" fill="#334155"/>
+  <rect x="500" y="105" width="180" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="500" y="119" width="150" height="8" rx="4" fill="#cbd5e1"/>
+  <!-- Bottom-right card -->
+  <rect x="480" y="165" width="280" height="90" rx="8" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="500" y="185" width="220" height="12" rx="6" fill="#334155"/>
+  <rect x="500" y="205" width="180" height="8" rx="4" fill="#cbd5e1"/>
+  <!-- Bottom-left card -->
+  <rect x="40" y="270" width="220" height="100" rx="8" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="60" y="290" width="160" height="12" rx="6" fill="#334155"/>
+  <rect x="60" y="310" width="140" height="8" rx="4" fill="#cbd5e1"/>
+  <!-- Bottom-center card -->
+  <rect x="280" y="270" width="180" height="100" rx="8" fill="#fef3c7"/>
+  <rect x="300" y="290" width="120" height="12" rx="6" fill="#92400e"/>
+  <rect x="300" y="310" width="100" height="8" rx="4" fill="#d97706"/>
+  <rect x="300" y="326" width="140" height="8" rx="4" fill="#d97706"/>
+</svg>

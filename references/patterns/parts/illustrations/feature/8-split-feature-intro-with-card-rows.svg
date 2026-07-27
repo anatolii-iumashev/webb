@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <!-- Left intro -->
+  <rect x="14" y="14" width="12" height="4" rx="2" fill="#3b82f6"/>
+  <rect x="14" y="24" width="120" height="9" rx="4.5" fill="#334155"/>
+  <rect x="14" y="38" width="140" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="14" y="47" width="120" height="5" rx="2.5" fill="#94a3b8"/>
+  <!-- Right: card rows -->
+  <rect x="175" y="14" width="210" height="54" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="193" cy="30" r="5" fill="#3b82f6"/>
+  <rect x="205" y="26" width="80" height="4" rx="2" fill="#334155"/>
+  <rect x="205" y="34" width="140" height="3" rx="1.5" fill="#94a3b8"/>
+
+  <rect x="175" y="76" width="210" height="54" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="193" cy="92" r="5" fill="#10b981"/>
+  <rect x="205" y="88" width="80" height="4" rx="2" fill="#334155"/>
+  <rect x="205" y="96" width="140" height="3" rx="1.5" fill="#94a3b8"/>
+
+  <rect x="175" y="138" width="210" height="54" rx="6" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="193" cy="154" r="5" fill="#f59e0b"/>
+  <rect x="205" y="150" width="80" height="4" rx="2" fill="#334155"/>
+  <rect x="205" y="158" width="140" height="3" rx="1.5" fill="#94a3b8"/>
+</svg>

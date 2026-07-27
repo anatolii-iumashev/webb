@@ -1,5 +1,5 @@
 ---
-name: web-design-patterns
+name: patterns
 description: Генерирует веб-страницы и секции по современным дизайн-паттернам из TypeUI и Flowbite. Используй при создании лендингов, маркетинговых страниц, SaaS-сайтов.
 trigger_phrases:
   - "сгенерируй страницу"

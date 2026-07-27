@@ -1,0 +1,28 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_n7)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<!-- navbar -->
+<rect x="33.5" y="29.5" width="384" height="36" rx="11.5" fill="white"/>
+<rect x="33.5" y="53.5" width="384" height="12" fill="white"/>
+<line x1="33.5" y1="65.5" x2="417.5" y2="65.5" stroke="#E2E2E6" stroke-width=".8"/>
+<!-- logo -->
+<rect x="55" y="37" width="22" height="22" rx="5" fill="#303030"/>
+<text x="85" y="50" font-family="sans-serif" font-size="10" font-weight="600" fill="#303030">Docs</text>
+<!-- search bar -->
+<rect x="145" y="39" width="160" height="18" rx="6" fill="#F3F4F6" stroke="#E2E2E6" stroke-width=".8"/>
+<circle cx="160" cy="48" r="4" stroke="#8E8E93" stroke-width="1" fill="none"/>
+<line x1="163" y1="51" x2="166" y2="54" stroke="#8E8E93" stroke-width="1"/>
+<text x="178" y="50" font-family="sans-serif" font-size="7" fill="#8E8E93">Search docs...</text>
+<text x="340" y="50" font-family="sans-serif" font-size="8" fill="#525252">Docs</text>
+<text x="375" y="50" font-family="sans-serif" font-size="8" fill="#525252">API</text>
+<!-- content -->
+<rect x="55" y="80" width="341" height="155" rx="6" fill="#F3F4F6"/>
+</g>
+<defs><clipPath id="clip_n7"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

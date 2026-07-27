@@ -1,0 +1,28 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_f6)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<circle cx="165" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="172" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="179" cy="49" r="2.5" fill="#C5C5CC"/>
+<!-- minimal centered layout -->
+<rect x="155" y="68" width="141" height="5" rx="2.5" fill="#E2E2E6"/>
+<rect x="170" y="80" width="110" height="5" rx="2.5" fill="#E2E2E6"/>
+<!-- simple lines for questions -->
+<text x="225" y="108" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#303030">How does it work?</text>
+<rect x="150" y="115" width="152" height="4" rx="2" fill="#E2E2E6"/>
+<rect x="160" y="124" width="130" height="4" rx="2" fill="#E2E2E6"/>
+
+<text x="225" y="150" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#303030">Is there a free trial?</text>
+<rect x="150" y="157" width="152" height="4" rx="2" fill="#E2E2E6"/>
+<rect x="160" y="166" width="130" height="4" rx="2" fill="#E2E2E6"/>
+
+<text x="225" y="192" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#303030">What is your refund policy?</text>
+<rect x="150" y="199" width="152" height="4" rx="2" fill="#E2E2E6"/>
+<rect x="160" y="208" width="130" height="4" rx="2" fill="#E2E2E6"/>
+</g>
+<defs><clipPath id="clip0_f6"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

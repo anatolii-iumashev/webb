@@ -1,0 +1,36 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_f7)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width=".8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<!-- page content (light) -->
+<rect x="55" y="42" width="341" height="50" rx="6" fill="#F3F4F6"/>
+<!-- dark footer -->
+<rect x="55" y="108" width="341" height="132" rx="6" fill="#1A1A2E"/>
+<!-- logo -->
+<rect x="70" y="120" width="22" height="22" rx="5" fill="white"/>
+<text x="100" y="135" font-family="sans-serif" font-size="10" font-weight="600" fill="white">Brand</text>
+<text x="70" y="155" font-family="sans-serif" font-size="6" fill="#8E8EA0">Building the future of work.</text>
+<!-- columns -->
+<text x="200" y="128" font-family="sans-serif" font-size="7" font-weight="600" fill="white">Product</text>
+<text x="200" y="142" font-family="sans-serif" font-size="6" fill="#8E8EA0">Features</text>
+<text x="200" y="154" font-family="sans-serif" font-size="6" fill="#8E8EA0">Pricing</text>
+<text x="200" y="166" font-family="sans-serif" font-size="6" fill="#8E8EA0">Integrations</text>
+<text x="280" y="128" font-family="sans-serif" font-size="7" font-weight="600" fill="white">Company</text>
+<text x="280" y="142" font-family="sans-serif" font-size="6" fill="#8E8EA0">About</text>
+<text x="280" y="154" font-family="sans-serif" font-size="6" fill="#8E8EA0">Blog</text>
+<text x="280" y="166" font-family="sans-serif" font-size="6" fill="#8E8EA0">Careers</text>
+<text x="360" y="128" font-family="sans-serif" font-size="7" font-weight="600" fill="white">Legal</text>
+<text x="360" y="142" font-family="sans-serif" font-size="6" fill="#8E8EA0">Privacy</text>
+<text x="360" y="154" font-family="sans-serif" font-size="6" fill="#8E8EA0">Terms</text>
+<!-- bottom bar -->
+<line x1="70" y1="200" x2="381" y2="200" stroke="#2D2D4A" stroke-width=".8"/>
+<text x="225" y="216" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#8E8EA0">© 2025 Brand. All rights reserved.</text>
+<text x="380" y="216" font-family="sans-serif" font-size="6" fill="#8E8EA0">🌐 EN</text>
+</g>
+<defs><clipPath id="clip_f7"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

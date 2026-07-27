@@ -1,0 +1,38 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_sp3)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<!-- carousel testimonial -->
+<rect x="70" y="55" width="310" height="65" rx="6" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="1"/>
+<text x="225" y="78" text-anchor="middle" font-family="sans-serif" font-size="7.5" fill="#525252" font-style="italic">"This product transformed our workflow."</text>
+<text x="225" y="97" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">— Jane D., CTO at TechCorp</text>
+<!-- carousel dots -->
+<circle cx="200" cy="110" r="2" fill="#303030"/>
+<circle cx="212" cy="110" r="2" fill="#E2E2E6"/>
+<circle cx="224" cy="110" r="2" fill="#E2E2E6"/>
+<circle cx="236" cy="110" r="2" fill="#E2E2E6"/>
+<circle cx="248" cy="110" r="2" fill="#E2E2E6"/>
+<!-- stats row -->
+<rect x="57" y="130" width="82" height="48" rx="5" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="1"/>
+<text x="98" y="152" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#303030">10M+</text>
+<text x="98" y="168" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Downloads</text>
+<rect x="150" y="130" width="82" height="48" rx="5" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="1"/>
+<text x="191" y="152" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#303030">99.9%</text>
+<text x="191" y="168" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Uptime</text>
+<rect x="243" y="130" width="82" height="48" rx="5" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="1"/>
+<text x="284" y="152" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#303030">500+</text>
+<text x="284" y="168" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Integrations</text>
+<rect x="336" y="130" width="82" height="48" rx="5" fill="#FAFAFA" stroke="#E2E2E6" stroke-width="1"/>
+<text x="377" y="152" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#303030">4.9★</text>
+<text x="377" y="168" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Rating</text>
+<!-- CTA -->
+<rect x="175" y="198" width="101" height="22" rx="5" fill="#303030"/>
+<text x="225" y="213" text-anchor="middle" font-family="sans-serif" font-size="7.5" fill="white">Get started →</text>
+</g>
+<defs><clipPath id="clip0_sp3"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

@@ -1,0 +1,34 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_sp9)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+<circle cx="165" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="172" cy="49" r="2.5" fill="#C5C5CC"/><circle cx="179" cy="49" r="2.5" fill="#C5C5CC"/>
+<!-- left stats -->
+<text x="90" y="75" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#303030">10M+</text>
+<text x="90" y="90" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Downloads</text>
+<text x="90" y="112" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#303030">99.9%</text>
+<text x="90" y="127" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Uptime</text>
+<text x="90" y="149" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#303030">500+</text>
+<text x="90" y="164" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#8E8E93">Integrations</text>
+<rect x="45" y="180" width="90" height="22" rx="5" fill="#303030"/>
+<text x="90" y="195" text-anchor="middle" font-family="sans-serif" font-size="7" fill="white">Get started →</text>
+<!-- right illustration placeholder -->
+<rect x="170" y="72" width="220" height="140" rx="8" fill="#F3F4F6" stroke="#E2E2E6" stroke-width="1"/>
+<!-- chart bars inside illustration -->
+<rect x="195" y="110" width="18" height="65" rx="3" fill="#B2B2B2"/>
+<rect x="220" y="90" width="18" height="85" rx="3" fill="#B2B2B2"/>
+<rect x="245" y="80" width="18" height="95" rx="3" fill="#303030"/>
+<rect x="270" y="95" width="18" height="80" rx="3" fill="#B2B2B2"/>
+<rect x="295" y="100" width="18" height="75" rx="3" fill="#B2B2B2"/>
+<rect x="320" y="70" width="18" height="105" rx="3" fill="#B2B2B2"/>
+<rect x="345" y="105" width="18" height="70" rx="3" fill="#B2B2B2"/>
+<!-- trend line -->
+<polyline points="195,155 220,135 245,120 270,140 295,140 320,110 345,145" stroke="#303030" stroke-width="1.5" fill="none"/>
+</g>
+<defs><clipPath id="clip0_sp9"><rect width="451.33" height="281" fill="white"/></clipPath></defs>
+</svg>

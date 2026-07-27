@@ -1,0 +1,32 @@
+<svg width="452" height="270" viewBox="0 0 452 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="452" height="270" fill="#F4F4F6"/>
+<rect x="28" y="12" width="396" height="246" rx="12" fill="white" stroke="#E2E0E0"/>
+<rect x="156" y="34" width="140" height="4" rx="2" fill="#A0A0A0"/>
+<rect x="126" y="44" width="200" height="3" rx="1.5" fill="#C5C5CC"/>
+<!-- row 1 with industry icons -->
+<rect x="48" y="72" width="76" height="48" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="58" y="80" width="56" height="24" rx="4" fill="#D0D0D6"/>
+<circle cx="62" cy="110" r="6" fill="#EBF5FF"/><text x="62" y="113" text-anchor="middle" font-size="6" fill="#2563EB" font-family="sans-serif">H</text>
+<rect x="142" y="72" width="76" height="48" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="152" y="80" width="56" height="24" rx="4" fill="#D0D0D6"/>
+<circle cx="156" cy="110" r="6" fill="#FEF3C7"/><text x="156" y="113" text-anchor="middle" font-size="6" fill="#D97706" font-family="sans-serif">F</text>
+<rect x="236" y="72" width="76" height="48" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="246" y="80" width="56" height="24" rx="4" fill="#D0D0D6"/>
+<circle cx="250" cy="110" r="6" fill="#ECFDF5"/><text x="250" y="113" text-anchor="middle" font-size="6" fill="#059669" font-family="sans-serif">E</text>
+<rect x="330" y="72" width="76" height="48" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="340" y="80" width="56" height="24" rx="4" fill="#D0D0D6"/>
+<circle cx="344" cy="110" r="6" fill="#FDF2F8"/><text x="344" y="113" text-anchor="middle" font-size="5" fill="#DB2777" font-family="sans-serif">M</text>
+<!-- row 2 -->
+<rect x="48" y="140" width="76" height="48" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="58" y="148" width="56" height="24" rx="4" fill="#D0D0D6"/>
+<circle cx="62" cy="178" r="6" fill="#F3E8FF"/><text x="62" y="181" text-anchor="middle" font-size="6" fill="#7C3AED" font-family="sans-serif">T</text>
+<rect x="142" y="140" width="76" height="48" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="152" y="148" width="56" height="24" rx="4" fill="#D0D0D6"/>
+<circle cx="156" cy="178" r="6" fill="#FFF7ED"/><text x="156" y="181" text-anchor="middle" font-size="5" fill="#EA580C" font-family="sans-serif">G</text>
+<rect x="236" y="140" width="76" height="48" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="246" y="148" width="56" height="24" rx="4" fill="#D0D0D6"/>
+<circle cx="250" cy="178" r="6" fill="#F0FDF4"/><text x="250" y="181" text-anchor="middle" font-size="6" fill="#16A34A" font-family="sans-serif">A</text>
+<rect x="330" y="140" width="76" height="48" rx="8" fill="#F8F8FA" stroke="#E8E8EC"/>
+<rect x="340" y="148" width="56" height="24" rx="4" fill="#D0D0D6"/>
+<circle cx="344" cy="178" r="6" fill="#FFFBEB"/><text x="344" y="181" text-anchor="middle" font-size="5" fill="#CA8A04" font-family="sans-serif">L</text>
+</svg>

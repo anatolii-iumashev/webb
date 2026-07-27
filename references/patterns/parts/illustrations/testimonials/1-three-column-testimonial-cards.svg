@@ -1,0 +1,65 @@
+<svg width="452" height="281" viewBox="0 0 452 281" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_test_1)">
+<path d="M451.33 0H0V281H451.33V0Z" fill="#F4F4F6"/>
+<path d="M33.85 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M417.48 0V281" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 31.61H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<path d="M0 249.39H451.33" stroke="#E2E2E6" stroke-width="0.8"/>
+<!-- inner card area -->
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" fill="white"/>
+<rect x="33.5" y="29.5" width="384" height="222" rx="11.5" stroke="#E2E0E0"/>
+
+<!-- H2 heading -->
+<rect x="120" y="46" width="211" height="8" rx="2" fill="#303030"/>
+<rect x="155" y="60" width="141" height="4" rx="2" fill="#A0A0A8"/>
+
+<!-- Card 1 -->
+<rect x="47" y="82" width="115" height="158" rx="8" fill="white" stroke="#E8E8EC"/>
+<!-- Stars -->
+<text x="62" y="102" font-size="12" fill="#F59E0B">★★★★★</text>
+<!-- Quote lines -->
+<rect x="62" y="111" width="85" height="3" rx="1.5" fill="#525252"/>
+<rect x="62" y="118" width="85" height="3" rx="1.5" fill="#525252"/>
+<rect x="62" y="125" width="75" height="3" rx="1.5" fill="#525252"/>
+<rect x="62" y="132" width="55" height="3" rx="1.5" fill="#A0A0A8"/>
+<!-- Avatar -->
+<circle cx="75" cy="168" r="10" fill="#E2E2E6"/>
+<circle cx="75" cy="168" r="10" stroke="#D0D0D8"/>
+<text x="75" y="172" font-size="8" text-anchor="middle" fill="#A0A0A8">👤</text>
+<!-- Name -->
+<rect x="90" y="161" width="60" height="4" rx="2" fill="#303030"/>
+<rect x="90" y="168" width="50" height="3" rx="1.5" fill="#A0A0A8"/>
+<rect x="90" y="174" width="35" height="3" rx="1.5" fill="#A0A0A8"/>
+
+<!-- Card 2 -->
+<rect x="168" y="82" width="115" height="158" rx="8" fill="white" stroke="#E8E8EC"/>
+<text x="183" y="102" font-size="12" fill="#F59E0B">★★★★★</text>
+<rect x="183" y="111" width="85" height="3" rx="1.5" fill="#525252"/>
+<rect x="183" y="118" width="85" height="3" rx="1.5" fill="#525252"/>
+<rect x="183" y="125" width="80" height="3" rx="1.5" fill="#525252"/>
+<rect x="183" y="132" width="45" height="3" rx="1.5" fill="#A0A0A8"/>
+<circle cx="196" cy="168" r="10" fill="#E2E2E6"/>
+<circle cx="196" cy="168" r="10" stroke="#D0D0D8"/>
+<text x="196" y="172" font-size="8" text-anchor="middle" fill="#A0A0A8">👤</text>
+<rect x="211" y="161" width="60" height="4" rx="2" fill="#303030"/>
+<rect x="211" y="168" width="50" height="3" rx="1.5" fill="#A0A0A8"/>
+<rect x="211" y="174" width="35" height="3" rx="1.5" fill="#A0A0A8"/>
+
+<!-- Card 3 -->
+<rect x="289" y="82" width="115" height="158" rx="8" fill="white" stroke="#E8E8EC"/>
+<text x="304" y="102" font-size="12" fill="#F59E0B">★★★★★</text>
+<rect x="304" y="111" width="85" height="3" rx="1.5" fill="#525252"/>
+<rect x="304" y="118" width="85" height="3" rx="1.5" fill="#525252"/>
+<rect x="304" y="125" width="70" height="3" rx="1.5" fill="#525252"/>
+<rect x="304" y="132" width="50" height="3" rx="1.5" fill="#A0A0A8"/>
+<circle cx="317" cy="168" r="10" fill="#E2E2E6"/>
+<circle cx="317" cy="168" r="10" stroke="#D0D0D8"/>
+<text x="317" y="172" font-size="8" text-anchor="middle" fill="#A0A0A8">👤</text>
+<rect x="332" y="161" width="60" height="4" rx="2" fill="#303030"/>
+<rect x="332" y="168" width="50" height="3" rx="1.5" fill="#A0A0A8"/>
+<rect x="332" y="174" width="35" height="3" rx="1.5" fill="#A0A0A8"/>
+</g>
+<defs>
+<clipPath id="clip0_test_1"><rect width="451.33" height="281" fill="white"/></clipPath>
+</defs>
+</svg>
