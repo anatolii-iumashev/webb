@@ -35,13 +35,35 @@
 
 Optional skills from the [skills.sh](https://skills.sh) ecosystem — install as needed to simplify common tasks and enhance the AI assistant.
 
-| Skill | Repository | Purpose |
-|-------|-------------|-----------|
-| **Impeccable** | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design language for AI: 23 commands, 7 domain references (typography, color, motion, space, interaction, responsive, UX copy), anti-pattern detector. Mature layer on top of frontend design. |
-| **Frontend Design** | [anthropics/skills](https://github.com/anthropics/skills) — `frontend-design` | Production frontend design: bold aesthetics, unique typography, animations, spatial composition. Deliberately avoids "AI patterns" (Inter, purple gradients). |
-| **Canvas Design** | [anthropics/skills](https://github.com/anthropics/skills) — `canvas-design` | Museum-quality visual artifacts through philosophical aesthetic movements. PDF/PNG with minimal text — posters, covers, art objects. |
-| **Web Design Guidelines** | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — `web-design-guidelines` | UI code audit using Vercel's Web Interface Guidelines: design, accessibility, UX practices. Output in `file:line` format. |
-| **Skill Creator** | [anthropics/skills](https://github.com/anthropics/skills) — `skill-creator` | Create and iteratively improve AI skills with structured evaluations and benchmarking. For packaging repeatable workflows into skills. |
+### Impeccable
+
+Repository: [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
+
+Design language for AI: 23 commands, 7 domain references (typography, color, motion, space, interaction, responsive, UX copy), anti-pattern detector. Mature layer on top of frontend design.
+
+### Frontend Design
+
+Repository: [anthropics/skills](https://github.com/anthropics/skills) — `frontend-design`
+
+Production frontend design: bold aesthetics, unique typography, animations, spatial composition. Deliberately avoids "AI patterns" (Inter, purple gradients).
+
+### Canvas Design
+
+Repository: [anthropics/skills](https://github.com/anthropics/skills) — `canvas-design`
+
+Museum-quality visual artifacts through philosophical aesthetic movements. PDF/PNG with minimal text — posters, covers, art objects.
+
+### Web Design Guidelines
+
+Repository: [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — `web-design-guidelines`
+
+UI code audit using Vercel's Web Interface Guidelines: design, accessibility, UX practices. Output in `file:line` format.
+
+### Skill Creator
+
+Repository: [anthropics/skills](https://github.com/anthropics/skills) — `skill-creator`
+
+Create and iteratively improve AI skills with structured evaluations and benchmarking. For packaging repeatable workflows into skills.
 
 Install example:
 ```bash
